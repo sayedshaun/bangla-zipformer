@@ -1,0 +1,6 @@
+end=25	K=3	uam=1	WER=14.42	WER_nopunct=13.94	CER_nopunct=4.40	recogs-bn_dev-epoch-25_avg-3_context-2_max-sym-per-frame-1_use-averaged-model.txt
+end=25	K=5	uam=1	WER=14.48	WER_nopunct=13.99	CER_nopunct=4.39	recogs-bn_dev-epoch-25_avg-5_context-2_max-sym-per-frame-1_use-averaged-model.txt
+end=25	K=8	uam=1	WER=14.45	WER_nopunct=13.96	CER_nopunct=4.39	recogs-bn_dev-epoch-25_avg-8_context-2_max-sym-per-frame-1_use-averaged-model.txt
+end=25	K=12	uam=1	WER=14.50	WER_nopunct=14.02	CER_nopunct=4.41	recogs-bn_dev-epoch-25_avg-12_context-2_max-sym-per-frame-1_use-averaged-model.txt
+end=25	K=16	uam=1	WER=14.52	WER_nopunct=14.03	CER_nopunct=4.43	recogs-bn_dev-epoch-25_avg-16_context-2_max-sym-per-frame-1_use-averaged-model.txt
+end=25	K=20	uam=1	WER=14.68	WER_nopunct=14.18	CER_nopunct=4.46	recogs-bn_dev-epoch-25_avg-20_context-2_max-sym-per-frame-1_use-averaged-model.txt

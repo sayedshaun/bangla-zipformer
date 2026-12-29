@@ -1,0 +1,2 @@
+epoch-23  dev WER 14.65 (punct-stripped 14.16, CER 4.52)  [best so far, picked by dev WER]
+FINAL final-avg3-end25.pt = average of epochs 23-25 (generate_averaged_model --epoch 25 --avg 3). Dev (beam4) WER 14.17 / CER 4.29; Test (beam4) WER 14.37 (punct-stripped 13.82) / CER 4.30; test greedy WER 14.67. Chosen on dev only.

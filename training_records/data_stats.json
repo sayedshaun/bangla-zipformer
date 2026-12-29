@@ -1,0 +1,155 @@
+{
+ "train": {
+  "utts": 772605,
+  "hours": 1209.6,
+  "mean_s": 5.64,
+  "median_s": 4.5,
+  "min_s": 0.1,
+  "max_s": 40.6,
+  "words": 8202235,
+  "unique_words": 242087,
+  "words_per_utt": 10.6,
+  "chars": 47801513,
+  "tagged_utts": 67092,
+  "per_source": {
+   "indicvoices": [
+    328372,
+    632.0
+   ],
+   "openslr": [
+    214332,
+    211.3
+   ],
+   "vaani": [
+    114634,
+    159.1
+   ],
+   "kathbath": [
+    46459,
+    82.3
+   ],
+   "common": [
+    43892,
+    73.2
+   ],
+   "shrutilipi": [
+    17554,
+    27.6
+   ],
+   "fleurs": [
+    4240,
+    15.3
+   ],
+   "ben10": [
+    1272,
+    6.0
+   ],
+   "openslr37": [
+    1850,
+    2.9
+   ]
+  }
+ },
+ "dev": {
+  "utts": 5282,
+  "hours": 8.1,
+  "mean_s": 5.55,
+  "median_s": 4.4,
+  "min_s": 0.21,
+  "max_s": 29.85,
+  "words": 55168,
+  "unique_words": 12976,
+  "words_per_utt": 10.4,
+  "chars": 321156,
+  "tagged_utts": 475,
+  "per_source": {
+   "indicvoices": [
+    2201,
+    4.2
+   ],
+   "openslr": [
+    1504,
+    1.5
+   ],
+   "vaani": [
+    790,
+    1.1
+   ],
+   "kathbath": [
+    324,
+    0.6
+   ],
+   "common": [
+    308,
+    0.5
+   ],
+   "shrutilipi": [
+    109,
+    0.2
+   ],
+   "fleurs": [
+    28,
+    0.1
+   ],
+   "ben10": [
+    7,
+    0.0
+   ],
+   "openslr37": [
+    11,
+    0.0
+   ]
+  }
+ },
+ "test": {
+  "utts": 10485,
+  "hours": 16.4,
+  "mean_s": 5.64,
+  "median_s": 4.5,
+  "min_s": 0.16,
+  "max_s": 26.64,
+  "words": 112188,
+  "unique_words": 20269,
+  "words_per_utt": 10.7,
+  "chars": 652812,
+  "tagged_utts": 957,
+  "per_source": {
+   "indicvoices": [
+    4482,
+    8.7
+   ],
+   "openslr": [
+    2867,
+    2.8
+   ],
+   "vaani": [
+    1638,
+    2.3
+   ],
+   "kathbath": [
+    634,
+    1.1
+   ],
+   "common": [
+    539,
+    0.9
+   ],
+   "shrutilipi": [
+    219,
+    0.3
+   ],
+   "fleurs": [
+    60,
+    0.2
+   ],
+   "ben10": [
+    16,
+    0.1
+   ],
+   "openslr37": [
+    30,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+wandb/
+third_party/
+zipformer/exp_*/
+data/fbank/
+data/lang_bpe_500/transcript_words.txt
+
+# Over the GitHub 100 MB file limit: attach weights to a Release instead
+*.pt

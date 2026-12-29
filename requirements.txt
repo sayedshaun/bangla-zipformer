@@ -1,0 +1,12 @@
+# k2 is installed separately: it must match your torch and CUDA (see README)
+torch==2.11.0
+torchaudio==2.11.0
+lhotse==1.33.0
+sentencepiece==0.2.2
+kaldialign==0.12.0
+pypinyin==0.50.0
+soundfile==0.14.0
+tensorboard==2.21.0
+wandb==0.30.0
+dill==0.4.1
+numpy==2.5.3

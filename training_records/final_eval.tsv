@@ -1,0 +1,4 @@
+bn_dev	end=25	K=3	modified_beam_search	beam=4	n=5282	WER=14.17	WER_nopunct=13.69	CER_nopunct=4.29	143s
+bn_dev	end=25	K=3	modified_beam_search	beam=8	n=5282	WER=14.21	WER_nopunct=13.72	CER_nopunct=4.29	165s
+bn_test	end=25	K=3	greedy_search	beam=-	n=10485	WER=14.67	WER_nopunct=14.11	CER_nopunct=4.46	150s
+bn_test	end=25	K=3	modified_beam_search	beam=4	n=10485	WER=14.37	WER_nopunct=13.82	CER_nopunct=4.30	278s
