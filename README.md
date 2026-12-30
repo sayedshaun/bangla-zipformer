@@ -68,19 +68,20 @@ Beam search with beam size 4, on 10,485 test and 5,282 dev clips. Lower is bette
 
 ### Training data: 1,209.6 hours from nine sources
 
-| Source | Hours |
-|---|---:|
-| IndicVoices | 632.0 |
-| OpenSLR-53 | 211.3 |
-| Vaani | 159.1 |
-| Kathbath | 82.3 |
-| Common Voice | 73.2 |
-| Shrutilipi | 27.6 |
-| FLEURS | 15.3 |
-| BEN10 (dialects) | 6.0 |
-| OpenSLR-37 | 2.9 |
+| Source | Hours | Share | Training clips | Test clips | Test WER % |
+|---|---:|---:|---:|---:|---:|
+| IndicVoices | 632.0 | 52.2% | 328,372 | 4,482 | 11.7 |
+| OpenSLR-53 | 211.3 | 17.5% | 214,332 | 2,867 | 11.1 |
+| Vaani | 159.1 | 13.2% | 114,634 | 1,638 | 24.7 |
+| Kathbath | 82.3 | 6.8% | 46,459 | 634 | 10.0 |
+| Common Voice | 73.2 | 6.1% | 43,892 | 539 | 14.4 |
+| Shrutilipi | 27.6 | 2.3% | 17,554 | 219 | 20.2 |
+| FLEURS | 15.3 | 1.3% | 4,240 | 60 | 14.6 |
+| BEN10 (dialects) | 6.0 | 0.5% | 1,272 | 16 | 78.4 |
+| OpenSLR-37 | 2.9 | 0.2% | 1,850 | 30 | 15.7 |
+| **Total** | **1,209.6** | **100%** | **772,605** | **10,485** | **14.4** |
 
-Results per source and references are on the [model page](https://huggingface.co/SayedShaun/bangla-zipformer-onnx).
+Test WER is for the PyTorch model with beam search. BEN10 has only 16 test clips, so its score is a rough indication. References are on the [model page](https://huggingface.co/SayedShaun/bangla-zipformer-onnx).
 
 ## Setup
 
