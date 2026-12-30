@@ -61,7 +61,7 @@ Split audio longer than about 20 seconds first. The [model page](https://hugging
 
 | Version | Size | Test WER % | Test CER % | Dev WER % | Dev CER % |
 |---|---:|---:|---:|---:|---:|
-| PyTorch (this repository) | 251 MB | **14.37** | **4.30** | 14.17 | 4.29 |
+| PyTorch (this repository) | 262 MB | **14.37** | **4.30** | 14.17 | 4.29 |
 | ONNX int8 (Hugging Face) | 71 MB | 14.44 | 4.32 | 14.30 | 4.31 |
 
 Beam search with beam size 4, on 10,485 test and 5,282 dev clips. Lower is better. WER counts punctuation attached to words; CER ignores punctuation. Dev and test are held-out clips from the training sources. The averaging window and beam size were chosen on dev.
@@ -81,7 +81,7 @@ Beam search with beam size 4, on 10,485 test and 5,282 dev clips. Lower is bette
 | OpenSLR-37 | 2.9 | 0.2% | 1,850 | 30 | 15.7 |
 | **Total** | **1,209.6** | **100%** | **772,605** | **10,485** | **14.4** |
 
-Test WER is for the PyTorch model with beam search. BEN10 has only 16 test clips, so its score is a rough indication. References are on the [model page](https://huggingface.co/SayedShaun/bangla-zipformer-onnx).
+Training used only clips of 1-20 seconds, about 1,168 of these hours. Test WER is for the PyTorch model with beam search. BEN10 has only 16 test clips, so its score is a rough indication. References are on the [model page](https://huggingface.co/SayedShaun/bangla-zipformer-onnx).
 
 ## Setup
 
@@ -103,7 +103,7 @@ pip install -r requirements.txt
 ./setup.sh
 ```
 
-**4. Download the weights (251 MB) and check them**
+**4. Download the weights (262 MB) and check them**
 
 ```bash
 wget https://github.com/sayedshaun/bangla-zipformer/releases/download/v1.0/final-avg3-end25.pt
