@@ -5,7 +5,7 @@
 **Bangla (Bengali) speech recognition: training code, tokenizer and weights**
 
 [![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-ONNX%20model-FFD21E)](https://huggingface.co/SayedShaun/bangla-zipformer-onnx)
-[![Weights](https://img.shields.io/badge/PyTorch%20weights-v1.0-EE4C2C?logo=pytorch&logoColor=white)](https://github.com/sayed-shaun/bangla-zipformer/releases/tag/v1.0)
+[![Weights](https://img.shields.io/badge/PyTorch%20weights-v1.0-EE4C2C?logo=pytorch&logoColor=white)](https://github.com/sayedshaun/bangla-zipformer/releases/tag/v1.0)
 [![Code license](https://img.shields.io/badge/code-Apache--2.0-blue)](LICENSE)
 [![Weights license](https://img.shields.io/badge/weights-CC%20BY--SA%204.0-green)](LICENSE-WEIGHTS-CC-BY-SA-4.0)
 
@@ -66,8 +66,7 @@ Split audio longer than about 20 seconds first. The [model page](https://hugging
 
 Beam search with beam size 4, on 10,485 test and 5,282 dev clips. Lower is better. WER counts punctuation attached to words; CER ignores punctuation. Dev and test are held-out clips from the training sources. The averaging window and beam size were chosen on dev.
 
-<details>
-<summary><b>Training data: 1,209.6 hours from nine sources</b></summary>
+### Training data: 1,209.6 hours from nine sources
 
 | Source | Hours |
 |---|---:|
@@ -83,8 +82,6 @@ Beam search with beam size 4, on 10,485 test and 5,282 dev clips. Lower is bette
 
 Results per source and references are on the [model page](https://huggingface.co/SayedShaun/bangla-zipformer-onnx).
 
-</details>
-
 ## Setup
 
 You need this for training or for decoding with PyTorch. Training needs an NVIDIA GPU that supports bf16. We used Python 3.12 and one RTX 5080 (16 GB).
@@ -92,7 +89,7 @@ You need this for training or for decoding with PyTorch. Training needs an NVIDI
 **1. Get the code and install the packages**
 
 ```bash
-git clone https://github.com/sayed-shaun/bangla-zipformer.git
+git clone https://github.com/sayedshaun/bangla-zipformer.git
 cd bangla-zipformer
 pip install -r requirements.txt
 ```
@@ -108,7 +105,7 @@ pip install -r requirements.txt
 **4. Download the weights (251 MB) and check them**
 
 ```bash
-wget https://github.com/sayed-shaun/bangla-zipformer/releases/download/v1.0/final-avg3-end25.pt
+wget https://github.com/sayedshaun/bangla-zipformer/releases/download/v1.0/final-avg3-end25.pt
 sha256sum -c SHA256SUMS
 ```
 
@@ -218,12 +215,9 @@ This scores your prepared `bn_test` or `bn_dev` split. Transcripts and WER are w
 - Speaker overlap between training and test clips was not checked, so scores may be optimistic for new speakers.
 - The model is not streaming, and it was trained on clips of up to 20 seconds.
 
-<details>
-<summary><b>Reproducibility</b></summary>
+## Reproducibility
 
 The training and decoding scripts were restored to the versions used in October 2026 and checked against the original logs. Replaying the start of training gave the same first-batch loss (7.67) and first validation loss (7.533) as the original run. Decoding 263 test clips gave the original transcript for 260. A small difference in the data loader during epochs 1-5 could not be recovered. Expect close results from a retrain, not identical weights.
-
-</details>
 
 ## License
 
